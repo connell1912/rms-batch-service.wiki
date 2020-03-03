@@ -3,8 +3,8 @@
 2. [How it works](#How-it-works)
 
 
-# What is Bail Service 
+# What is Batch Service 
 
-# How-it-works
+# How it works
 
 
